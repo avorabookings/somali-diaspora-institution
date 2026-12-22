@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Somali Diaspora Institution</title>
+<meta name="claude:search" content="Full-screen slide presentation for the Somali Diaspora Institution (Connect, Invest, Empower): the December 2027 goal of 500+ members, 80+ businesses, 20+ public leaders and 200+ diaspora arrivals; the founding team; five departments and the office; a mockup of the future website; four quarterly milestones; the long-term road; and the call to book a consultation. Midnight navy, heritage gold and ivory. Arrow keys, click or swipe to move.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Cinzel:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ease:cubic-bezier(.2,.8,.2,1);--navy:#0B1A30;--navy2:#12233F;--gold:#D4AF6A;--goldd:#8C6B2E;--ivory:#F7F3EA;--blue:#4189DD;--serif:'Cormorant Garamond',Georgia,serif;--wm:Cinzel,Georgia,serif}
+html,body{height:100%;overflow:hidden}
+body{position:fixed;inset:0;--bg:var(--navy);--ink:#F7F3EA;--mut:#B8C2D3;--line:#24375A;--acc:var(--gold);--card:#12233F;background:var(--bg);color:var(--ink);font-family:Inter,'Segoe UI',Arial,sans-serif;transition:background-color .7s var(--ease),color .7s var(--ease);-webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none;font-variant-numeric:lining-nums}
+body.light{--bg:#F7F3EA;--ink:#0B1A30;--mut:#4E5A6E;--line:#E2D9C6;--acc:#8C6B2E;--card:#FFFDF8}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(1200px 800px at 92% -10%,rgba(65,137,221,.16),transparent 60%),radial-gradient(900px 700px at 0% 110%,rgba(212,175,106,.08),transparent 60%);transition:opacity .7s;pointer-events:none}
+body.light::before{opacity:0}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden}
+section{position:absolute;inset:0;visibility:hidden;transition:visibility 0s .25s;pointer-events:none}
+section.on{visibility:visible;transition-delay:0s;pointer-events:auto}
+section [data-a]{opacity:0;transform:translateY(34px);transition:opacity .2s ease,transform 0s .25s}
+section.on [data-a]{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .9s var(--ease);transition-delay:calc(.12s + var(--i,0)*85ms)}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1;text-wrap:balance}
+h1{font-size:150px}h2{font-size:96px}
+h3{font-family:var(--serif);font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-.005em}
+p{font-size:32px;line-height:1.45;color:var(--mut);text-wrap:pretty}
+b{color:var(--ink);font-weight:600}
+.kick{display:flex;align-items:center;gap:18px;font-size:21px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+.kick::before{content:"";width:44px;height:2px;background:currentColor}
+.col{position:absolute;left:130px;top:0;bottom:110px;width:860px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.col.n{left:96px;width:470px;gap:28px}.col.n h2{font-size:68px}.col.n p{font-size:27px}
+.ctr{position:absolute;inset:0 0 110px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.top{position:absolute;left:130px;right:130px;top:122px;display:flex;flex-direction:column;gap:22px}
+.top h2{font-size:80px}
+.gold{color:var(--acc)}
+/* brand */
+.mk{display:block;overflow:visible}
+.lock{display:flex;align-items:center;gap:48px;text-align:left}
+.lock .rule{width:2px;align-self:stretch;background:linear-gradient(rgba(212,175,106,0),var(--gold) 18%,var(--gold) 82%,rgba(212,175,106,0))}
+.wm{font-family:var(--wm);font-weight:500;text-transform:uppercase;letter-spacing:.09em;line-height:1.12;color:var(--gold)}
+.tl{font-weight:600;letter-spacing:.36em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+#brand{position:absolute;left:130px;top:40px;display:flex;align-items:center;gap:16px;font-family:var(--wm);font-size:19px;letter-spacing:.12em;color:var(--acc);transition:opacity .5s,color .7s;z-index:5}
+#brand.off{opacity:0}
+#brand svg{width:38px;height:38px}
+#count{position:absolute;right:130px;top:48px;font-size:19px;font-weight:600;letter-spacing:.16em;color:var(--mut);transition:opacity .5s;z-index:5}
+#count.off{opacity:0}
+/* weave: the cover mark assembles itself */
+.weave g rect{transform-box:fill-box;transform-origin:center}
+.weave g rect:not(:last-child){opacity:0;transform:scale(.2)}
+.on .weave g rect:not(:last-child){animation:cell .8s var(--ease) both}
+.weave g rect:last-child{stroke-dasharray:1;stroke-dashoffset:1}
+.on .weave g rect:last-child{animation:drawf 1.6s 1.1s var(--ease) both}
+@keyframes cell{from{opacity:0;transform:scale(.2) rotate(-20deg)}to{opacity:1;transform:none}}
+@keyframes drawf{to{stroke-dashoffset:0}}
+.halo{position:absolute;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,106,.22),rgba(212,175,106,0) 62%);animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.12);opacity:.7}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;width:1660px}
+.stat{border:1px solid #2E4468;background:linear-gradient(160deg,rgba(31,62,110,.45),rgba(18,35,63,.35));border-radius:30px;padding:40px 44px 44px;text-align:left;position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(212,175,106,.16) 50%,transparent 60%);transform:translateX(-100%)}
+.on .stat::after{animation:sheen 2.4s 1.4s var(--ease) both}
+@keyframes sheen{to{transform:translateX(100%)}}
+.stat .num{font-family:var(--serif);font-weight:700;font-size:170px;line-height:.95;color:var(--gold);letter-spacing:-.02em}
+.stat p{font-size:29px;margin-top:14px}
+/* map */
+#sky{position:absolute;inset:0;width:1920px;height:1080px}
+/* quote */
+.quote{font-family:var(--serif);font-style:italic;font-weight:600;font-size:118px;line-height:1.04;color:var(--ink);max-width:1500px;letter-spacing:-.01em}
+.qm{font-family:var(--serif);font-size:300px;line-height:.5;color:var(--acc);height:120px}
+/* identity */
+.sws{display:grid;gap:26px}
+.sw{display:flex;align-items:center;gap:30px}
+.chip{width:96px;height:96px;border-radius:26px;border:1px solid #2E4468;flex:none}
+.sw h3{font-size:42px}.sw h3 span{font-family:Inter,Arial,sans-serif;font-size:21px;font-weight:500;color:#6A7489;margin-left:14px;letter-spacing:.06em}
+.sw p{font-size:25px;margin-top:2px}
+/* team */
+.team{position:absolute;left:130px;right:130px;top:282px;display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px 24px 26px;height:328px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 40px -30px rgba(11,26,48,.35)}
+.pc .row{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.av{width:58px;height:58px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:var(--wm);font-size:21px;letter-spacing:.04em;box-shadow:inset 0 0 0 1.5px rgba(212,175,106,.6)}
+.where{font-size:17px;font-weight:600;letter-spacing:.04em;background:#F3EBD8;color:#7A5C24;border-radius:999px;padding:7px 14px}
+.pc h3{font-size:38px}
+.pc p{font-size:20.5px;line-height:1.42}
+/* trio */
+.trio{position:absolute;left:130px;right:130px;top:350px;display:flex;justify-content:space-between}
+.trio>div{width:430px;text-align:center;position:relative;z-index:1}
+.node{width:188px;height:188px;margin:0 auto 30px;border-radius:50%;display:grid;place-items:center;background:var(--navy2);border:2px solid #2E4468}
+.node.g{border-radius:52px;background:linear-gradient(150deg,#1A3360,#0B1A30);border-color:var(--gold);box-shadow:0 0 70px -10px rgba(212,175,106,.5)}
+.node svg.o{height:78px;fill:none;stroke:#F7F3EA;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.trio p{font-size:27px;margin-top:8px}
+.wire{position:absolute;top:444px;height:2px;background:#2E4468}
+.wire i{position:absolute;top:-7px;width:16px;height:16px;border-radius:50%;background:var(--gold);box-shadow:0 0 18px var(--gold);opacity:0}
+.on .wire i{animation:run 2.6s 1s linear infinite}
+.on .wire.b i{animation-delay:2.3s}
+@keyframes run{0%{left:0;opacity:0}12%,88%{opacity:1}100%{left:calc(100% - 16px);opacity:0}}
+.chips{position:absolute;left:130px;right:130px;top:830px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.chips span{font-size:22px;font-weight:500;padding:14px 24px;border-radius:999px;border:1px solid #5A4A2A;color:var(--ivory);background:rgba(212,175,106,.06)}
+.chips span:first-child{background:var(--gold);color:var(--navy);border-color:var(--gold);font-weight:600}
+/* departments */
+.door{position:absolute;left:130px;right:130px;top:262px;height:186px;border-radius:30px;background:linear-gradient(120deg,#16305A,#0B1A30 65%);color:var(--ivory);display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-shadow:0 30px 60px -36px rgba(11,26,48,.7)}
+.door h3{font-size:50px;color:var(--ivory)}
+.door p{font-size:24px;color:#B8C2D3;max-width:960px;margin-top:10px}
+.dn{font-size:18px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.door .dn{color:var(--gold)}
+.goal{border-left:2px solid rgba(212,175,106,.5);padding-left:34px;min-width:300px}
+.goal small{display:block;font-size:17px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#B8C2D3}
+.goal strong{display:block;font-family:var(--serif);font-size:52px;font-weight:700;color:var(--gold);line-height:1.1}
+.goal em{font-style:normal;font-size:20px;color:#B8C2D3}
+.drops{position:absolute;left:130px;right:130px;top:448px;height:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.drops div{position:relative}
+.drops div::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line)}
+.drops i{position:absolute;left:50%;top:0;width:12px;height:12px;margin-left:-5px;border-radius:50%;background:var(--goldd);opacity:0}
+.on .drops i{animation:drip 2.2s 1s var(--ease) infinite}
+.drops div:nth-child(2) i{animation-delay:1.25s}.drops div:nth-child(3) i{animation-delay:1.5s}.drops div:nth-child(4) i{animation-delay:1.75s}
+@keyframes drip{0%{top:0;opacity:0}15%{opacity:1}80%{opacity:1}100%{top:54px;opacity:0}}
+.depts{position:absolute;left:130px;right:130px;top:512px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.dept{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px 30px 26px;height:420px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 40px -30px rgba(11,26,48,.35)}
+.dept h3{font-size:34px}
+.dept p{font-size:21px;line-height:1.4}
+.dept .goal{margin-top:auto;border-left-color:#D9C79F;min-width:0;padding-left:22px}
+.dept .goal small,.dept .goal em{color:var(--mut)}
+.dept .goal strong{font-size:32px;color:var(--goldd);white-space:nowrap}
+/* office */
+.plan{position:absolute;left:110px;top:262px;width:1180px;height:750px;transform:scale(.9);transform-origin:0 0}
+.pin{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--navy);color:var(--gold);border:2px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:26px;box-shadow:0 8px 20px -6px rgba(11,26,48,.6)}
+.pin::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--gold);opacity:0}
+.on .pin::after{animation:ping 2.4s 1.2s ease-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.legend{position:absolute;left:1240px;right:110px;top:262px;display:grid;gap:0}
+.legend>div{display:grid;grid-template-columns:62px 1fr;align-items:start;padding:20px 0;border-top:1.5px solid var(--line)}
+.legend .pin{position:static;margin:0;width:42px;height:42px;font-size:23px}
+.legend .pin::after{display:none}
+.legend h3{font-size:31px}.legend p{font-size:21px;margin-top:4px}
+.note{font-size:19px;color:var(--mut);padding-top:18px}
+/* window: the website, stays put across the vision slides */
+#win{position:absolute;left:0;top:118px;width:1210px;height:820px;border-radius:24px;overflow:hidden;background:#FFFDF8;box-shadow:0 0 0 1px rgba(212,175,106,.35),0 60px 120px -40px rgba(0,0,0,.65),0 0 120px -40px rgba(212,175,106,.35);transform:translate(2100px,0);transition:transform 1s var(--ease);z-index:3}
+#bar{height:46px;background:#EFE9DC;display:flex;align-items:center;gap:9px;padding:0 20px}
+#bar i{width:13px;height:13px;border-radius:50%;background:#D3C8B1}
+#bar span{margin:0 auto;padding:5px 22px;border-radius:999px;background:#FFFDF8;font-size:17px;color:#6A7489;transform:translateX(-30px)}
+#vw{position:relative;height:774px;overflow:hidden}
+#vw>.v{position:absolute;inset:0;opacity:0;transform:scale(1.015);transition:opacity .5s ease,transform .9s var(--ease)}
+#vw>.v.cur{opacity:1;transform:none}
+#hl{position:absolute;border:4px solid var(--gold);border-radius:20px;opacity:0;transition:all .7s var(--ease);z-index:4;box-shadow:0 0 0 9999px rgba(11,26,48,0),0 0 40px rgba(212,175,106,.6)}
+#hl.on{opacity:1;transition-delay:.45s}
+#demo{position:absolute;right:130px;top:52px;font-size:19px;color:var(--mut);opacity:0;transition:opacity .4s;z-index:6;letter-spacing:.04em}
+#demo.on{opacity:1}
+.sn{display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:76px;background:var(--navy);color:var(--ivory)}
+.sn .b{display:flex;align-items:center;gap:12px;font-family:var(--wm);font-size:17px;letter-spacing:.1em;color:var(--gold)}
+.sn .b svg{width:30px;height:30px}
+.sn nav2{display:flex;gap:28px;font-size:16px;color:#B8C2D3}
+.sn nav2 u{text-decoration:none;color:var(--gold);border-bottom:2px solid var(--gold);padding-bottom:3px}
+.vh{background:radial-gradient(800px 400px at 90% 0%,#1F3E6E,#0B1A30 70%);padding:40px 48px 46px;color:var(--ivory)}
+.vh h4{font-family:var(--serif);font-size:74px;font-weight:600;line-height:1}
+.vh p{font-size:21px;color:#B8C2D3;margin:16px 0 26px;max-width:640px}
+.vbtn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:600;font-size:18px;padding:14px 26px;border-radius:999px}
+.vc{display:grid;grid-template-columns:repeat(6,1fr);padding:30px 34px 26px;border-bottom:1px solid #EAE3D3}
+.vc>div{padding:0 14px;border-left:1px solid #EAE3D3}.vc>div:first-child{border-left:0}
+.vc b{display:block;font-family:var(--serif);font-size:54px;font-weight:700;color:var(--goldd);line-height:1}
+.vc span{display:block;font-size:15.5px;line-height:1.35;color:#4E5A6E;margin-top:8px}
+.vp{padding:26px 48px}
+.vp h5,.vr h5{font-family:var(--serif);font-size:32px;font-weight:700;color:var(--navy);margin-bottom:16px}
+.paths{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.paths div{border:1px solid #E6DFCF;border-radius:16px;padding:18px;background:#fff}
+.paths strong{display:block;font-family:var(--serif);font-size:25px;color:var(--navy)}
+.paths span{font-size:14.5px;color:#6A7489}
+.vr{padding:34px 48px}
+.vr h4{font-family:var(--serif);font-size:52px;font-weight:600;color:var(--navy);line-height:1.05}
+.vr>p{font-size:19px;color:#4E5A6E;margin:10px 0 24px}
+.split{display:flex;height:22px;border-radius:999px;overflow:hidden;gap:3px}
+.split i{display:block;height:100%}
+.lgd{display:flex;gap:26px;margin:14px 0 28px;font-size:15.5px;color:#4E5A6E}
+.lgd span{display:flex;align-items:center;gap:8px}.lgd i{width:12px;height:12px;border-radius:4px;display:inline-block}
+.bz{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bz div{border:1px solid #E6DFCF;border-radius:18px;padding:18px 20px;background:#fff}
+.bz small{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--goldd)}
+.bz strong{display:block;font-family:var(--serif);font-size:26px;color:var(--navy);margin:6px 0 2px}
+.bz span{font-size:15px;color:#6A7489}.bz em{float:right;font-style:normal;font-size:14px;color:var(--goldd);font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:18px}
+th{font-size:13.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#6A7489;text-align:left;padding:0 12px 12px;border-bottom:2px solid #E6DFCF}
+td{font-size:18px;color:#3E4A5E;padding:15px 12px;border-bottom:1px solid #EFE9DC}
+td.t{font-family:var(--serif);font-size:32px;font-weight:700;color:var(--goldd);line-height:1}
+td.l{font-weight:700;color:var(--navy);letter-spacing:.05em}
+/* statement */
+.state{background:radial-gradient(1400px 900px at 85% 10%,#1F3E6E,rgba(11,26,48,0) 65%)}
+.state::before{content:"";position:absolute;left:50%;top:50%;width:2600px;height:2600px;margin:-1300px;background:conic-gradient(from 0deg,transparent,rgba(212,175,106,.16),transparent 25%,transparent 50%,rgba(65,137,221,.12),transparent 75%);animation:spin 18s linear infinite;opacity:0;transition:opacity 1s}
+.state.on::before{opacity:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.state h1{font-size:176px;color:var(--gold);width:1500px}
+/* roadmap */
+.rail{position:absolute;left:130px;right:130px;top:420px;height:3px;background:var(--line)}
+.rail::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--gold),#F3DFA6);transform:scaleX(0);transform-origin:left}
+.on .rail::after{animation:grow 1.8s .4s var(--ease) both}
+@keyframes grow{to{transform:none}}
+.rail i{position:absolute;top:-7px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 20px var(--gold);opacity:0}
+.on .rail i{animation:run 3.4s 2.2s linear infinite}
+.qs{position:absolute;left:130px;right:130px;top:404px;display:grid;grid-template-columns:repeat(4,1fr);gap:48px}
+.qs .dot{width:36px;height:36px;border-radius:50%;background:var(--navy);border:3px solid var(--gold);margin-bottom:34px;box-shadow:0 0 0 8px rgba(212,175,106,.12)}
+.qs small{font-size:19px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.qs h3{font-size:50px;margin:10px 0 14px}
+.qs p{font-size:24px}
+.qs .ck{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:21px;color:var(--ivory)}
+.qs .ck b{color:var(--gold)}
+/* quarter slides */
+.li{display:grid;gap:0;margin-top:4px}
+.li>div{display:grid;grid-template-columns:70px 1fr;padding:20px 0;border-top:1.5px solid var(--line);align-items:baseline}
+.li>div>span{font-family:var(--serif);font-size:40px;font-weight:700;color:var(--acc);line-height:1}
+.li p{font-size:27px;line-height:1.4}
+.who{font-weight:700;color:var(--gold);white-space:nowrap}.who i{display:inline-block;width:96px}
+#trk{position:absolute;left:1120px;top:150px;width:670px;height:780px;border-radius:34px;padding:44px 48px;background:linear-gradient(160deg,#16305A,#0E1D36 70%);border:1px solid #2E4468;box-shadow:0 60px 120px -50px rgba(0,0,0,.7),0 0 100px -50px rgba(212,175,106,.5);transform:translate(1000px,0);transition:transform 1s var(--ease);z-index:3}
+#trk .hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:22px}
+#trk .hd small{font-size:18px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+#trk .hd span{font-size:20px;color:#B8C2D3}
+.tr{padding:14px 0;border-top:1px solid #24375A}
+.tr .t1{display:flex;justify-content:space-between;align-items:baseline}
+.tr .t1 span{font-size:23px;color:#B8C2D3}
+.tr .t1 b{font-family:var(--serif);font-size:58px;font-weight:700;color:var(--ivory);line-height:1}
+.tr .bar{height:8px;border-radius:9px;background:#24375A;margin-top:12px;overflow:hidden}
+.tr .bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--goldd),var(--gold),#F3DFA6);transition:width 1.2s .35s var(--ease)}
+.tr small{display:block;font-size:16px;color:#6A7489;margin-top:6px;text-align:right}
+/* climb */
+.charts{position:absolute;left:130px;right:130px;top:360px;display:grid;grid-template-columns:repeat(4,1fr);gap:60px}
+.ch h3{font-size:38px}.ch small{font-size:19px;font-weight:600;color:var(--acc);letter-spacing:.06em}
+.bars{height:400px;display:flex;align-items:flex-end;gap:16px;margin-top:26px;border-bottom:1.5px solid var(--line)}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bars div b{font-family:var(--serif);font-size:30px;font-weight:700;margin-bottom:8px}
+.bars div i{display:block;width:100%;border-radius:12px 12px 0 0;background:#D9CFB8;transform:scaleY(0);transform-origin:bottom}
+.bars div:last-child i{background:linear-gradient(#E3C98F,var(--goldd));box-shadow:0 0 40px -6px rgba(140,107,46,.6)}
+.on .bars div i{animation:up 1s var(--ease) both}
+@keyframes up{to{transform:none}}
+.bars div b{opacity:0}.on .bars div b{animation:fade .5s both}
+@keyframes fade{to{opacity:1}}
+.qx{display:flex;gap:16px;margin-top:10px}.qx span{flex:1;text-align:center;font-size:18px;color:var(--mut);font-weight:600}
+/* pots */
+.pots{position:absolute;left:130px;right:130px;top:450px;height:230px;display:flex}
+.pots>div{flex:1;border-radius:28px;display:flex;flex-direction:column;justify-content:center;padding:0 40px;color:var(--ivory)}
+.pots>div h3{font-size:56px}
+.pots>div span{font-size:20px;opacity:.8;margin-top:8px}
+.pots .p1{background:#0B1A30}.pots .p2{background:#16305A}.pots .p3{background:#24375A}.pots .p4{background:linear-gradient(140deg,#C9A45C,#8C6B2E)}
+.pots>div+div{margin-left:-28px}
+.on .pots>div+div{animation:cut 1s var(--ease) both}
+.on .pots .p2{animation-delay:.9s}.on .pots .p3{animation-delay:1.1s}.on .pots .p4{animation-delay:1.3s}
+@keyframes cut{from{margin-left:-28px}to{margin-left:20px}}
+.potcap{position:absolute;left:130px;right:130px;top:720px;font-size:27px}
+/* long term */
+.hz{position:absolute;left:130px;right:130px;top:380px;display:grid;grid-template-columns:repeat(3,1fr);gap:70px}
+.hz>div{border-top:2px solid var(--line);padding-top:30px;position:relative}
+.hz>div::before{content:"";position:absolute;left:0;top:-2px;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left}
+.on .hz>div::before{animation:grow 1.2s var(--ease) both}
+.on .hz>div:nth-child(1)::before{animation-delay:.5s}.on .hz>div:nth-child(2)::before{animation-delay:1s}.on .hz>div:nth-child(3)::before{animation-delay:1.5s}
+.yr{font-family:var(--serif);font-size:110px;font-weight:700;line-height:1;background:linear-gradient(120deg,#F3DFA6,#D4AF6A 45%,#8C6B2E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hz h3{font-size:44px;margin:6px 0 18px}
+.hz ul{list-style:none;display:grid;gap:12px}
+.hz li{font-size:24px;line-height:1.4;color:var(--mut);padding-left:24px;position:relative}
+.hz li::before{content:"";position:absolute;left:0;top:14px;width:9px;height:9px;transform:rotate(45deg);background:var(--gold)}
+.fine{position:absolute;left:130px;right:130px;top:900px;font-size:20px;color:#6A7489}
+/* ask */
+.tc{position:absolute;left:130px;right:130px;top:560px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.tc>div{border:1px solid #2E4468;border-radius:28px;padding:34px 36px 38px;background:rgba(18,35,63,.6)}
+.tc small{font-family:var(--serif);font-size:46px;font-weight:700;color:var(--gold);line-height:1}
+.tc h3{font-size:42px;margin:12px 0 10px}
+.tc p{font-size:24px}
+.qr{margin-top:46px;border:2px dashed rgba(212,175,106,.6);border-radius:22px;padding:22px 40px;font-size:24px;color:var(--gold);letter-spacing:.06em}
+/* nav */
+nav{position:absolute;left:130px;right:130px;bottom:30px;display:flex;gap:22px;z-index:7}
+nav button{flex:1;background:none;border:0;padding:12px 0 8px;font-family:inherit;font-size:21px;font-weight:500;line-height:1.2;color:var(--mut);text-align:left;cursor:pointer;transition:color .4s}
+nav button::before{content:"";display:block;height:4px;border-radius:2px;margin-bottom:12px;background:linear-gradient(90deg,var(--goldd),var(--gold)) no-repeat var(--line);background-size:var(--p,0%) 100%;transition:background-size .6s var(--ease)}
+nav button.on{color:var(--ink)}
+nav button:focus-visible{outline:3px solid var(--gold);outline-offset:6px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}.weave g rect{opacity:1!important;transform:none!important;stroke-dashoffset:0!important}.bars div i{transform:none}.bars div b{opacity:1}.pots>div+div{margin-left:20px}.rail::after,.hz>div::before{transform:none}}
+@media print{@page{size:1920px 1080px;margin:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sdiGold" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="110"><stop offset="0" stop-color="#F3DFA6"/><stop offset="0.5" stop-color="#D4AF6A"/><stop offset="1" stop-color="#9E7B3B"/></linearGradient></defs><symbol id="sdi" viewBox="-4 -4 128 128"><g transform="rotate(45 60 60)" fill="url(#sdiGold)"><rect x="26" y="27" width="20" height="7" rx="1.6"/><rect x="26" y="38" width="20" height="7" rx="1.6"/><rect x="51" y="26" width="7" height="20" rx="1.6"/><rect x="62" y="26" width="7" height="20" rx="1.6"/><rect x="74" y="27" width="20" height="7" rx="1.6"/><rect x="74" y="38" width="20" height="7" rx="1.6"/><rect x="27" y="50" width="7" height="20" rx="1.6"/><rect x="38" y="50" width="7" height="20" rx="1.6"/><rect x="50" y="51" width="20" height="7" rx="1.6"/><rect x="50" y="62" width="20" height="7" rx="1.6"/><rect x="75" y="50" width="7" height="20" rx="1.6"/><rect x="86" y="50" width="7" height="20" rx="1.6"/><rect x="26" y="75" width="20" height="7" rx="1.6"/><rect x="26" y="86" width="20" height="7" rx="1.6"/><rect x="51" y="74" width="7" height="20" rx="1.6"/><rect x="62" y="74" width="7" height="20" rx="1.6"/><rect x="74" y="75" width="20" height="7" rx="1.6"/><rect x="74" y="86" width="20" height="7" rx="1.6"/><rect x="17" y="17" width="86" height="86" fill="none" stroke="url(#sdiGold)" stroke-width="1.6"/></g></symbol></svg>
+<div id="stage">
+<div id="brand"><svg class="mk" aria-hidden="true"><use href="#sdi"/></svg>SOMALI DIASPORA INSTITUTION</div>
+<div id="count"></div>
+<div id="demo">Concept mockup · business names are examples</div>
+
+<!-- 1 · THE GOAL -->
+<section data-p="0" data-nb class="on">
+ <div class="ctr">
+  <div class="halo"></div>
+  <div class="lock" style="position:relative">
+   <svg class="mk weave" viewBox="-4 -4 128 128" width="330" height="330" aria-label="Somali Diaspora Institution mark: a gold diamond of nine woven cells"><g transform="rotate(45 60 60)" fill="url(#sdiGold)"><rect x="26" y="27" width="20" height="7" rx="1.6"/><rect x="26" y="38" width="20" height="7" rx="1.6"/><rect x="51" y="26" width="7" height="20" rx="1.6"/><rect x="62" y="26" width="7" height="20" rx="1.6"/><rect x="74" y="27" width="20" height="7" rx="1.6"/><rect x="74" y="38" width="20" height="7" rx="1.6"/><rect x="27" y="50" width="7" height="20" rx="1.6"/><rect x="38" y="50" width="7" height="20" rx="1.6"/><rect x="50" y="51" width="20" height="7" rx="1.6"/><rect x="50" y="62" width="20" height="7" rx="1.6"/><rect x="75" y="50" width="7" height="20" rx="1.6"/><rect x="86" y="50" width="7" height="20" rx="1.6"/><rect x="26" y="75" width="20" height="7" rx="1.6"/><rect x="26" y="86" width="20" height="7" rx="1.6"/><rect x="51" y="74" width="7" height="20" rx="1.6"/><rect x="62" y="74" width="7" height="20" rx="1.6"/><rect x="74" y="75" width="20" height="7" rx="1.6"/><rect x="74" y="86" width="20" height="7" rx="1.6"/><rect x="17" y="17" width="86" height="86" fill="none" stroke="url(#sdiGold)" stroke-width="1.6"/></g></svg>
+   <span class="rule" data-a style="--i:6"></span>
+   <div><p class="wm" data-a style="--i:7;font-size:92px">Somali<br>Diaspora<br>Institution</p><p class="tl" data-a style="--i:10;font-size:28px;margin-top:26px">Connect · Invest · Empower</p></div>
+  </div>
+ </div>
+</section>
+
+<section data-p="0">
+ <div class="ctr" style="gap:56px">
+  <p class="kick" data-a>Our goal</p>
+  <h1 data-a style="--i:1">By December 2027</h1>
+  <div class="stats">
+   <div class="stat" data-a style="--i:3"><div class="num"><span data-n="80" data-d="500">0</span>+</div><p>businesses founded, funded, supported or connected</p></div>
+   <div class="stat" data-a style="--i:4"><div class="num"><span data-n="20" data-d="650">0</span>+</div><p>members stepping into public leadership and service</p></div>
+   <div class="stat" data-a style="--i:5"><div class="num"><span data-n="200" data-d="800">0</span>+</div><p>diaspora arrivals welcomed home</p></div>
+  </div>
+  <p data-a style="--i:7;font-size:28px">Proposed targets for the board to agree.</p>
+ </div>
+</section>
+
+<section data-p="0">
+ <canvas id="sky" aria-label="Flight paths from London, Birmingham, Manchester, Canada, Sweden and the UAE landing in Somalia"></canvas>
+ <div class="col" style="width:600px">
+  <p class="kick" data-a>Why we exist</p>
+  <h2 data-a style="--i:1;font-size:84px">Today you land and figure it out alone.</h2>
+  <p data-a style="--i:2">From 2027, someone is waiting. People, departments and a clear pathway for whatever you came to do: <b>build, invest, lead, research, settle</b> or simply experience home.</p>
+ </div>
+</section>
+
+<section data-p="0" data-l>
+ <div class="ctr" style="gap:30px">
+  <div class="qm" data-a>“</div>
+  <p class="quote" data-a style="--i:1">We work for one another as we work for ourselves.</p>
+  <p class="kick" data-a style="--i:3;margin-top:24px">Our founding principle</p>
+ </div>
+</section>
+
+<!-- 2 · WHO WE ARE -->
+<section data-p="1">
+ <div class="col" style="width:820px;gap:52px">
+  <p class="kick" data-a>Our identity</p>
+  <div class="lock" data-a style="--i:1;gap:40px"><svg class="mk" viewBox="-4 -4 128 128" width="250" height="250" aria-label="Somali Diaspora Institution mark"><use href="#sdi" x="-4" y="-4" width="128" height="128"/></svg><span class="rule"></span><div><p class="wm" style="font-size:60px">Somali<br>Diaspora<br>Institution</p><p class="tl" style="font-size:20px;margin-top:18px">Connect · Invest · Empower</p></div></div>
+  <p data-a style="--i:2;font-size:28px">Nine woven cells, each one holding up its neighbours. Inspired by Somali weaving: a diaspora woven back together.</p>
+ </div>
+ <div class="sws" style="position:absolute;left:1120px;top:0;bottom:110px;align-content:center;width:680px">
+  <div class="sw" data-a style="--i:3"><div class="chip" style="background:#0B1A30"></div><div><h3>Midnight navy<span>#0B1A30</span></h3><p>Trust and stability, the colour of lasting institutions</p></div></div>
+  <div class="sw" data-a style="--i:4"><div class="chip" style="background:linear-gradient(140deg,#F3DFA6,#C9A45C 50%,#9E7B3B)"></div><div><h3>Heritage gold<span>#C9A45C</span></h3><p>Value, prosperity and achievement</p></div></div>
+  <div class="sw" data-a style="--i:5"><div class="chip" style="background:#F7F3EA"></div><div><h3>Ivory<span>#F7F3EA</span></h3><p>Clarity, openness and warmth</p></div></div>
+  <div class="sw" data-a style="--i:6"><div class="chip" style="background:#4189DD"></div><div><h3>Somali blue<span>#4189DD</span></h3><p>Home, used sparingly</p></div></div>
+ </div>
+</section>
+
+<section data-p="1" data-l>
+ <div class="top"><p class="kick" data-a>Who we are</p><h2 data-a style="--i:1">The founding team, across the diaspora</h2></div>
+ <div class="team" id="team"></div>
+</section>
+
+<section data-p="1">
+ <div class="top" style="text-align:center;align-items:center"><p class="kick" data-a>How it works</p><h2 data-a style="--i:1">One front door. Then the right department.</h2></div>
+ <div class="wire" style="left:560px;width:330px"><i></i></div>
+ <div class="wire b" style="left:1030px;width:330px"><i></i></div>
+ <div class="trio">
+  <div data-a style="--i:2"><div class="node"><svg class="o" viewBox="0 0 48 48"><circle cx="24" cy="16" r="8"/><path d="M8 42c2-9 8-14 16-14s14 5 16 14"/></svg></div><h3>You</h3><p>Wherever you live: UK, Canada, Sweden, the Gulf</p></div>
+  <div data-a style="--i:3"><div class="node g"><svg class="mk" viewBox="-4 -4 128 128" width="108" height="108" aria-hidden="true"><use href="#sdi" x="-4" y="-4" width="128" height="128"/></svg></div><h3>Consultation</h3><p>We learn who you are, what you have and what you want</p></div>
+  <div data-a style="--i:4"><div class="node"><svg class="o" viewBox="0 0 48 48"><path d="M6 18 24 8l18 10M10 20v16M19 20v16M29 20v16M38 20v16M6 41h36"/></svg></div><h3>Your department</h3><p>The people and partners who move you forward</p></div>
+ </div>
+ <div class="chips" data-a style="--i:6"><span>Consultation &amp; Member Services</span><span>Business &amp; Development</span><span>Politics &amp; Public Affairs</span><span>Welcoming, Travel &amp; Integration</span><span>Research &amp; Knowledge</span></div>
+</section>
+
+<section data-p="1" data-l>
+ <div class="top" style="top:108px"><p class="kick" data-a>What we are building</p><h2 data-a style="--i:1;font-size:76px">Five departments, one front door</h2></div>
+ <div class="door" data-a style="--i:2"><div><p class="dn">01 · The front door</p><h3>Consultation &amp; Member Services</h3><p>Every member starts here. We learn who you are, what you do, what you own and what you want to achieve, then route you to the right department.</p></div><div class="goal"><small>2027 target</small><strong>500+ members</strong><em>Lead: [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</em></div></div>
+ <div class="drops"><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div></div>
+ <div class="depts" id="depts"></div>
+</section>
+
+<section data-p="1" data-l>
+ <div class="top"><p class="kick" data-a>The office</p><h2 data-a style="--i:1">One floor. Five departments.</h2></div>
+ <div class="plan" data-a style="--i:2"><svg viewBox="0 0 1180 750" width="1180" height="750" aria-label="Isometric drawing of the office floor: research lab and glass boardroom at the back; business desks, welcoming lounge and reception with consultation tables at the front"><polygon points="5.3,294 784.7,744 784.7,735 5.3,285" fill="#D9D0BC" /><polygon points="1174.4,519 784.7,744 784.7,735 1174.4,510" fill="#B8C2D3" /><polygon points="395,60 1174.4,510 784.7,735 5.3,285" fill="#EFE9DC" /><polygon points="395,60 823.7,307.5 628.8,420 200.2,172.5" fill="#ECE8DE" /><polygon points="823.7,307.5 1174.4,510 979.6,622.5 628.8,420" fill="#E1E6EE" /><polygon points="200.2,172.5 511.9,352.5 317.1,465 5.3,285" fill="#E7E4DC" /><polygon points="511.9,352.5 745.7,487.5 550.9,600 317.1,465" fill="#EFEBE2" /><polygon points="745.7,487.5 979.6,622.5 784.7,735 550.9,600" fill="#EFE3C8" /><polygon points="496.3,415.5 652.2,505.5 558.7,559.5 402.8,469.5" fill="#E2DCCD" /><polygon points="776.9,685.5 823.7,712.5 784.7,735 737.9,708" fill="#2E4468" /><polygon points="-2.5,280.5 5.3,285 5.3,222 -2.5,217.5" fill="#EFE9DC" /><polygon points="402.8,55.5 5.3,285 5.3,222 402.8,-7.5" fill="#E6DFCF" /><polygon points="395,-12 402.8,-7.5 5.3,222 -2.5,217.5" fill="#FFFDF8" /><polygon points="395,60 1174.4,510 1174.4,447 395,-3" fill="#EFE9DC" /><polygon points="1182.2,505.5 1174.4,510 1174.4,447 1182.2,442.5" fill="#E6DFCF" /><polygon points="402.8,-7.5 1182.2,442.5 1174.4,447 395,-3" fill="#FFFDF8" /><polygon points="426.2,58.2 519.7,112.2 519.7,79.8 426.2,25.8" fill="#D3E2F1" /><polygon points="550.9,130.2 644.4,184.2 644.4,151.8 550.9,97.8" fill="#D3E2F1" /><polygon points="675.6,202.2 769.1,256.2 769.1,223.8 675.6,169.8" fill="#D3E2F1" /><polygon points="847.1,301.2 909.4,337.2 909.4,304.8 847.1,268.8" fill="#D3E2F1" /><polygon points="1096.5,445.2 1158.8,481.2 1158.8,448.8 1096.5,412.8" fill="#D3E2F1" /><polygon points="940.6,355.2 1065.3,427.2 1065.3,398.4 940.6,326.4" fill="#0B1A30" /><polygon points="169,170.7 91,215.7 91,183.3 169,138.3" fill="#D3E2F1" /><polygon points="75.4,224.7 13.1,260.7 13.1,228.3 75.4,192.3" fill="#D3E2F1" /><polygon points="348.2,65.4 223.5,137.4 223.5,112.2 348.2,40.2" fill="#FFFDF8" /><polygon points="415.3,93.3 438.6,106.8 438.6,94.2 415.3,80.7" fill="#0F1F38" /><polygon points="441.8,105 438.6,106.8 438.6,94.2 441.8,92.4" fill="#0B1A30" /><polygon points="418.4,78.9 441.8,92.4 438.6,94.2 415.3,80.7" fill="#2E4468" /><polygon points="477.6,129.3 501,142.8 501,130.2 477.6,116.7" fill="#0F1F38" /><polygon points="504.1,141 501,142.8 501,130.2 504.1,128.4" fill="#0B1A30" /><polygon points="480.7,114.9 504.1,128.4 501,130.2 477.6,116.7" fill="#2E4468" /><polygon points="372.4,163.1 392.7,174.8 392.7,164 372.4,152.3" fill="#0F1F38" /><polygon points="395.8,173 392.7,174.8 392.7,164 395.8,162.2" fill="#0B1A30" /><polygon points="375.5,150.5 395.8,162.2 392.7,164 372.4,152.3" fill="#2E4468" /><polygon points="540,165.3 563.4,178.8 563.4,166.2 540,152.7" fill="#0F1F38" /><polygon points="566.5,177 563.4,178.8 563.4,166.2 566.5,164.4" fill="#0B1A30" /><polygon points="543.1,150.9 566.5,164.4 563.4,166.2 540,152.7" fill="#2E4468" /><polygon points="371.6,100.5 683.4,280.5 683.4,271.5 371.6,91.5" fill="#DDD5C4" /><polygon points="714.6,262.5 683.4,280.5 683.4,271.5 714.6,253.5" fill="#C9BFA8" /><polygon points="402.8,73.5 714.6,253.5 683.4,271.5 371.6,91.5" fill="#FFFDF8" /><polygon points="317.8,194.6 328,200.4 328,194.1 317.8,188.3" fill="#0F1F38" /><polygon points="338.1,194.6 328,200.4 328,194.1 338.1,188.3" fill="#0B1A30" /><polygon points="328,182.4 338.1,188.3 328,194.1 317.8,188.3" fill="#2E4468" /><polygon points="434.7,199.1 455,210.8 455,200 434.7,188.3" fill="#0F1F38" /><polygon points="458.1,209 455,210.8 455,200 458.1,198.2" fill="#0B1A30" /><polygon points="437.9,186.5 458.1,198.2 455,200 434.7,188.3" fill="#2E4468" /><polygon points="602.3,201.3 625.7,214.8 625.7,202.2 602.3,188.7" fill="#0F1F38" /><polygon points="628.8,213 625.7,214.8 625.7,202.2 628.8,200.4" fill="#0B1A30" /><polygon points="605.4,186.9 628.8,200.4 625.7,202.2 602.3,188.7" fill="#2E4468" /><polygon points="364.6,221.6 374.7,227.4 374.7,221.1 364.6,215.3" fill="#0F1F38" /><polygon points="384.9,221.6 374.7,227.4 374.7,221.1 384.9,215.3" fill="#0B1A30" /><polygon points="374.7,209.4 384.9,215.3 374.7,221.1 364.6,215.3" fill="#2E4468" /><polygon points="324.9,172.5 574.3,316.5 574.3,307.5 324.9,163.5" fill="#DDD5C4" /><polygon points="613.2,294 574.3,316.5 574.3,307.5 613.2,285" fill="#C9BFA8" /><polygon points="363.8,141 613.2,285 574.3,307.5 324.9,163.5" fill="#FFFDF8" /><polygon points="411.4,248.6 421.5,254.4 421.5,248.1 411.4,242.3" fill="#0F1F38" /><polygon points="431.6,248.6 421.5,254.4 421.5,248.1 431.6,242.3" fill="#0B1A30" /><polygon points="421.5,236.4 431.6,242.3 421.5,248.1 411.4,242.3" fill="#2E4468" /><polygon points="497.1,235.1 517.4,246.8 517.4,236 497.1,224.3" fill="#0F1F38" /><polygon points="520.5,245 517.4,246.8 517.4,236 520.5,234.2" fill="#0B1A30" /><polygon points="500.2,222.5 520.5,234.2 517.4,236 497.1,224.3" fill="#2E4468" /><polygon points="664.7,237.3 688.1,250.8 688.1,238.2 664.7,224.7" fill="#0F1F38" /><polygon points="691.2,249 688.1,250.8 688.1,238.2 691.2,236.4" fill="#0B1A30" /><polygon points="667.8,222.9 691.2,236.4 688.1,238.2 664.7,224.7" fill="#2E4468" /><polygon points="458.1,275.6 468.3,281.4 468.3,275.1 458.1,269.3" fill="#0F1F38" /><polygon points="478.4,275.6 468.3,281.4 468.3,275.1 478.4,269.3" fill="#0B1A30" /><polygon points="468.3,263.4 478.4,269.3 468.3,275.1 458.1,269.3" fill="#2E4468" /><polygon points="559.5,271.1 579.7,282.8 579.7,272 559.5,260.3" fill="#0F1F38" /><polygon points="582.8,281 579.7,282.8 579.7,272 582.8,270.2" fill="#0B1A30" /><polygon points="562.6,258.5 582.8,270.2 579.7,272 559.5,260.3" fill="#2E4468" /><polygon points="714.6,289.5 739.5,303.9 739.5,258.9 714.6,244.5" fill="#0F1F38" /><polygon points="762.9,290.4 739.5,303.9 739.5,258.9 762.9,245.4" fill="#0B1A30" /><polygon points="737.9,231 762.9,245.4 739.5,258.9 714.6,244.5" fill="#2E4468" /><polygon points="504.9,302.6 515,308.4 515,302.1 504.9,296.3" fill="#0F1F38" /><polygon points="525.2,302.6 515,308.4 515,302.1 525.2,296.3" fill="#0B1A30" /><polygon points="515,290.4 525.2,296.3 515,302.1 504.9,296.3" fill="#2E4468" /><polygon points="745.7,307.5 770.7,321.9 770.7,276.9 745.7,262.5" fill="#0F1F38" /><polygon points="794.1,308.4 770.7,321.9 770.7,276.9 794.1,263.4" fill="#0B1A30" /><polygon points="769.1,249 794.1,263.4 770.7,276.9 745.7,262.5" fill="#2E4468" /><polygon points="616.3,382.2 628.8,389.4 628.8,381.3 616.3,374.1" fill="#E6DFCF" /><polygon points="641.3,382.2 628.8,389.4 628.8,381.3 641.3,374.1" fill="#D9D0BC" /><polygon points="628.8,366.9 641.3,374.1 628.8,381.3 616.3,374.1" fill="#FFFDF8" /><polygon points="617.9,374.1 628.8,380.4 628.8,366 617.9,359.7" fill="#8C6B2E" /><polygon points="639.7,374.1 628.8,380.4 628.8,366 639.7,359.7" fill="#6E5222" /><polygon points="628.8,353.4 639.7,359.7 628.8,366 617.9,359.7" fill="#D4AF6A" /><polygon points="823.7,307.5 628.8,420 628.8,366 823.7,253.5" fill="#CBDDF0" fill-opacity="0.35" stroke="#E3C98F" stroke-width="2"/><polygon points="803.4,337.2 815.9,344.4 815.9,336.3 803.4,329.1" fill="#E6DFCF" /><polygon points="828.3,337.2 815.9,344.4 815.9,336.3 828.3,329.1" fill="#D9D0BC" /><polygon points="815.9,321.9 828.3,329.1 815.9,336.3 803.4,329.1" fill="#FFFDF8" /><polygon points="805,329.1 815.9,335.4 815.9,321 805,314.7" fill="#8C6B2E" /><polygon points="826.8,329.1 815.9,335.4 815.9,321 826.8,314.7" fill="#6E5222" /><polygon points="815.9,308.4 826.8,314.7 815.9,321 805,314.7" fill="#D4AF6A" /><polygon points="861.9,402.5 875.1,410.1 875.1,400.2 861.9,392.6" fill="#0F1F38" /><polygon points="888.4,402.5 875.1,410.1 875.1,400.2 888.4,392.6" fill="#0B1A30" /><polygon points="875.1,384.9 888.4,392.6 875.1,400.2 861.9,392.6" fill="#2E4468" /><polygon points="784.7,405.6 797.9,413.3 797.9,403.4 784.7,395.7" fill="#0F1F38" /><polygon points="811.2,405.6 797.9,413.3 797.9,403.4 811.2,395.7" fill="#0B1A30" /><polygon points="797.9,388.1 811.2,395.7 797.9,403.4 784.7,395.7" fill="#2E4468" /><polygon points="900.8,425 914.1,432.6 914.1,422.7 900.8,415.1" fill="#0F1F38" /><polygon points="927.3,425 914.1,432.6 914.1,422.7 927.3,415.1" fill="#0B1A30" /><polygon points="914.1,407.4 927.3,415.1 914.1,422.7 900.8,415.1" fill="#2E4468" /><polygon points="939.8,447.5 953.1,455.1 953.1,445.2 939.8,437.6" fill="#0F1F38" /><polygon points="966.3,447.5 953.1,455.1 953.1,445.2 966.3,437.6" fill="#0B1A30" /><polygon points="953.1,429.9 966.3,437.6 953.1,445.2 939.8,437.6" fill="#2E4468" /><polygon points="780,449.7 793.3,457.4 793.3,447.5 780,439.8" fill="#0F1F38" /><polygon points="806.5,449.7 793.3,457.4 793.3,447.5 806.5,439.8" fill="#0B1A30" /><polygon points="793.3,432.2 806.5,439.8 793.3,447.5 780,439.8" fill="#2E4468" /><polygon points="784.7,429 971.8,537 971.8,529.8 784.7,421.8" fill="#DDD5C4" /><polygon points="1026.3,505.5 971.8,537 971.8,529.8 1026.3,498.3" fill="#C9BFA8" /><polygon points="839.3,390.3 1026.3,498.3 971.8,529.8 784.7,421.8" fill="#FFFDF8" /><polygon points="978.8,470 992,477.6 992,467.7 978.8,460.1" fill="#0F1F38" /><polygon points="1005.3,470 992,477.6 992,467.7 1005.3,460.1" fill="#0B1A30" /><polygon points="992,452.4 1005.3,460.1 992,467.7 978.8,460.1" fill="#2E4468" /><polygon points="819,472.2 832.2,479.9 832.2,470 819,462.3" fill="#0F1F38" /><polygon points="845.5,472.2 832.2,479.9 832.2,470 845.5,462.3" fill="#0B1A30" /><polygon points="832.2,454.7 845.5,462.3 832.2,470 819,462.3" fill="#2E4468" /><polygon points="1017.7,492.5 1031,500.1 1031,490.2 1017.7,482.6" fill="#0F1F38" /><polygon points="1044.2,492.5 1031,500.1 1031,490.2 1044.2,482.6" fill="#0B1A30" /><polygon points="1031,474.9 1044.2,482.6 1031,490.2 1017.7,482.6" fill="#2E4468" /><polygon points="858,494.7 871.2,502.4 871.2,492.5 858,484.8" fill="#0F1F38" /><polygon points="884.5,494.7 871.2,502.4 871.2,492.5 884.5,484.8" fill="#0B1A30" /><polygon points="871.2,477.2 884.5,484.8 871.2,492.5 858,484.8" fill="#2E4468" /><polygon points="1107.4,512.7 1119.8,519.9 1119.8,511.8 1107.4,504.6" fill="#E6DFCF" /><polygon points="1132.3,512.7 1119.8,519.9 1119.8,511.8 1132.3,504.6" fill="#D9D0BC" /><polygon points="1119.8,497.4 1132.3,504.6 1119.8,511.8 1107.4,504.6" fill="#FFFDF8" /><polygon points="1108.9,504.6 1119.8,510.9 1119.8,496.5 1108.9,490.2" fill="#8C6B2E" /><polygon points="1130.8,504.6 1119.8,510.9 1119.8,496.5 1130.8,490.2" fill="#6E5222" /><polygon points="1119.8,483.9 1130.8,490.2 1119.8,496.5 1108.9,490.2" fill="#D4AF6A" /><polygon points="896.9,517.2 910.2,524.9 910.2,515 896.9,507.3" fill="#0F1F38" /><polygon points="923.4,517.2 910.2,524.9 910.2,515 923.4,507.3" fill="#0B1A30" /><polygon points="910.2,499.7 923.4,507.3 910.2,515 896.9,507.3" fill="#2E4468" /><polygon points="999.8,529.8 1013.1,537.5 1013.1,527.6 999.8,519.9" fill="#0F1F38" /><polygon points="1026.3,529.8 1013.1,537.5 1013.1,527.6 1026.3,519.9" fill="#0B1A30" /><polygon points="1013.1,512.3 1026.3,519.9 1013.1,527.6 999.8,519.9" fill="#2E4468" /><polygon points="935.9,539.7 949.2,547.4 949.2,537.5 935.9,529.8" fill="#0F1F38" /><polygon points="962.4,539.7 949.2,547.4 949.2,537.5 962.4,529.8" fill="#0B1A30" /><polygon points="949.2,522.2 962.4,529.8 949.2,537.5 935.9,529.8" fill="#2E4468" /><polygon points="628.8,420 979.6,622.5 979.6,568.5 628.8,366" fill="#CBDDF0" fill-opacity="0.35" stroke="#E3C98F" stroke-width="2"/><polygon points="183.8,195.5 196.3,202.7 196.3,194.6 183.8,187.4" fill="#E6DFCF" /><polygon points="208.7,195.5 196.3,202.7 196.3,194.6 208.7,187.4" fill="#D9D0BC" /><polygon points="196.3,180.2 208.7,187.4 196.3,194.6 183.8,187.4" fill="#FFFDF8" /><polygon points="185.3,187.4 196.3,193.7 196.3,179.3 185.3,173" fill="#8C6B2E" /><polygon points="207.2,187.4 196.3,193.7 196.3,179.3 207.2,173" fill="#6E5222" /><polygon points="196.3,166.7 207.2,173 196.3,179.3 185.3,173" fill="#D4AF6A" /><polygon points="190.8,233.7 211.1,245.4 211.1,233.7 190.8,222" fill="#0F1F38" /><polygon points="214.2,243.6 211.1,245.4 211.1,233.7 214.2,231.9" fill="#0B1A30" /><polygon points="193.9,220.2 214.2,231.9 211.1,233.7 190.8,222" fill="#2E4468" /><polygon points="153.4,244.5 246.9,298.5 246.9,291.3 153.4,237.3" fill="#DDD5C4" /><polygon points="293.7,271.5 246.9,298.5 246.9,291.3 293.7,264.3" fill="#C9BFA8" /><polygon points="200.2,210.3 293.7,264.3 246.9,291.3 153.4,237.3" fill="#FFFDF8" /><polygon points="156.5,265.2 168.2,272 168.2,263 156.5,256.2" fill="#0F1F38" /><polygon points="179.9,265.2 168.2,272 168.2,263 179.9,256.2" fill="#0B1A30" /><polygon points="168.2,249.5 179.9,256.2 168.2,263 156.5,256.2" fill="#2E4468" /><polygon points="232.9,258 253.1,269.7 253.1,258 232.9,246.3" fill="#0F1F38" /><polygon points="256.3,267.9 253.1,269.7 253.1,258 256.3,256.2" fill="#0B1A30" /><polygon points="236,244.5 256.3,256.2 253.1,258 232.9,246.3" fill="#2E4468" /><polygon points="199.4,290 211.1,296.7 211.1,287.7 199.4,281" fill="#0F1F38" /><polygon points="222.8,290 211.1,296.7 211.1,287.7 222.8,281" fill="#0B1A30" /><polygon points="211.1,274.2 222.8,281 211.1,287.7 199.4,281" fill="#2E4468" /><polygon points="112.9,278.7 133.1,290.4 133.1,278.7 112.9,267" fill="#0F1F38" /><polygon points="136.2,288.6 133.1,290.4 133.1,278.7 136.2,276.9" fill="#0B1A30" /><polygon points="116,265.2 136.2,276.9 133.1,278.7 112.9,267" fill="#2E4468" /><polygon points="75.4,289.5 169,343.5 169,336.3 75.4,282.3" fill="#DDD5C4" /><polygon points="215.7,316.5 169,343.5 169,336.3 215.7,309.3" fill="#C9BFA8" /><polygon points="122.2,255.3 215.7,309.3 169,336.3 75.4,282.3" fill="#FFFDF8" /><polygon points="78.6,310.2 90.3,317 90.3,308 78.6,301.2" fill="#0F1F38" /><polygon points="101.9,310.2 90.3,317 90.3,308 101.9,301.2" fill="#0B1A30" /><polygon points="90.3,294.5 101.9,301.2 90.3,308 78.6,301.2" fill="#2E4468" /><polygon points="154.9,303 175.2,314.7 175.2,303 154.9,291.3" fill="#0F1F38" /><polygon points="178.3,312.9 175.2,314.7 175.2,303 178.3,301.2" fill="#0B1A30" /><polygon points="158.1,289.5 178.3,301.2 175.2,303 154.9,291.3" fill="#2E4468" /><polygon points="323.3,310.2 343.6,321.9 343.6,310.2 323.3,298.5" fill="#0F1F38" /><polygon points="346.7,320.1 343.6,321.9 343.6,310.2 346.7,308.4" fill="#0B1A30" /><polygon points="326.4,296.7 346.7,308.4 343.6,310.2 323.3,298.5" fill="#2E4468" /><polygon points="285.9,321 379.4,375 379.4,367.8 285.9,313.8" fill="#DDD5C4" /><polygon points="426.2,348 379.4,375 379.4,367.8 426.2,340.8" fill="#C9BFA8" /><polygon points="332.6,286.8 426.2,340.8 379.4,367.8 285.9,313.8" fill="#FFFDF8" /><polygon points="121.4,335 133.1,341.7 133.1,332.7 121.4,326" fill="#0F1F38" /><polygon points="144.8,335 133.1,341.7 133.1,332.7 144.8,326" fill="#0B1A30" /><polygon points="133.1,319.2 144.8,326 133.1,332.7 121.4,326" fill="#2E4468" /><polygon points="289,341.7 300.7,348.5 300.7,339.5 289,332.7" fill="#0F1F38" /><polygon points="312.4,341.7 300.7,348.5 300.7,339.5 312.4,332.7" fill="#0B1A30" /><polygon points="300.7,326 312.4,332.7 300.7,339.5 289,332.7" fill="#2E4468" /><polygon points="365.4,334.5 385.6,346.2 385.6,334.5 365.4,322.8" fill="#0F1F38" /><polygon points="388.8,344.4 385.6,346.2 385.6,334.5 388.8,332.7" fill="#0B1A30" /><polygon points="368.5,321 388.8,332.7 385.6,334.5 365.4,322.8" fill="#2E4468" /><polygon points="331.9,366.5 343.6,373.2 343.6,364.2 331.9,357.5" fill="#0F1F38" /><polygon points="355.3,366.5 343.6,373.2 343.6,364.2 355.3,357.5" fill="#0B1A30" /><polygon points="343.6,350.7 355.3,357.5 343.6,364.2 331.9,357.5" fill="#2E4468" /><polygon points="245.4,355.2 265.6,366.9 265.6,355.2 245.4,343.5" fill="#0F1F38" /><polygon points="268.7,365.1 265.6,366.9 265.6,355.2 268.7,353.4" fill="#0B1A30" /><polygon points="248.5,341.7 268.7,353.4 265.6,355.2 245.4,343.5" fill="#2E4468" /><polygon points="495.5,375.5 508,382.7 508,374.6 495.5,367.4" fill="#E6DFCF" /><polygon points="520.5,375.5 508,382.7 508,374.6 520.5,367.4" fill="#D9D0BC" /><polygon points="508,360.2 520.5,367.4 508,374.6 495.5,367.4" fill="#FFFDF8" /><polygon points="497.1,367.4 508,373.7 508,359.3 497.1,353" fill="#8C6B2E" /><polygon points="518.9,367.4 508,373.7 508,359.3 518.9,353" fill="#6E5222" /><polygon points="508,346.7 518.9,353 508,359.3 497.1,353" fill="#D4AF6A" /><polygon points="207.9,366 301.5,420 301.5,412.8 207.9,358.8" fill="#DDD5C4" /><polygon points="348.2,393 301.5,420 301.5,412.8 348.2,385.8" fill="#C9BFA8" /><polygon points="254.7,331.8 348.2,385.8 301.5,412.8 207.9,358.8" fill="#FFFDF8" /><polygon points="211.1,386.7 222.8,393.5 222.8,384.5 211.1,377.7" fill="#0F1F38" /><polygon points="234.4,386.7 222.8,393.5 222.8,384.5 234.4,377.7" fill="#0B1A30" /><polygon points="222.8,371 234.4,377.7 222.8,384.5 211.1,377.7" fill="#2E4468" /><polygon points="287.4,379.5 307.7,391.2 307.7,379.5 287.4,367.8" fill="#0F1F38" /><polygon points="310.8,389.4 307.7,391.2 307.7,379.5 310.8,377.7" fill="#0B1A30" /><polygon points="290.6,366 310.8,377.7 307.7,379.5 287.4,367.8" fill="#2E4468" /><polygon points="253.9,411.5 265.6,418.2 265.6,409.2 253.9,402.5" fill="#0F1F38" /><polygon points="277.3,411.5 265.6,418.2 265.6,409.2 277.3,402.5" fill="#0B1A30" /><polygon points="265.6,395.7 277.3,402.5 265.6,409.2 253.9,402.5" fill="#2E4468" /><polygon points="533.7,393.9 674,474.9 674,458.7 533.7,377.7" fill="#8C6B2E" /><polygon points="683.4,469.5 674,474.9 674,458.7 683.4,453.3" fill="#6E5222" /><polygon points="543.1,372.3 683.4,453.3 674,458.7 533.7,377.7" fill="#D4AF6A" /><polygon points="304.6,436.2 317.1,443.4 317.1,435.3 304.6,428.1" fill="#E6DFCF" /><polygon points="329.5,436.2 317.1,443.4 317.1,435.3 329.5,428.1" fill="#D9D0BC" /><polygon points="317.1,420.9 329.5,428.1 317.1,435.3 304.6,428.1" fill="#FFFDF8" /><polygon points="306.1,428.1 317.1,434.4 317.1,420 306.1,413.7" fill="#8C6B2E" /><polygon points="328,428.1 317.1,434.4 317.1,420 328,413.7" fill="#6E5222" /><polygon points="317.1,407.4 328,413.7 317.1,420 306.1,413.7" fill="#D4AF6A" /><polygon points="504.1,411 644.4,492 644.4,484.8 504.1,403.8" fill="#8C6B2E" /><polygon points="675.6,474 644.4,492 644.4,484.8 675.6,466.8" fill="#6E5222" /><polygon points="535.3,385.8 675.6,466.8 644.4,484.8 504.1,403.8" fill="#D4AF6A" /><polygon points="434,447 465.1,465 465.1,457.8 434,439.8" fill="#8C6B2E" /><polygon points="496.3,447 465.1,465 465.1,457.8 496.3,439.8" fill="#6E5222" /><polygon points="465.1,421.8 496.3,439.8 465.1,457.8 434,439.8" fill="#D4AF6A" /><polygon points="480.7,469.5 543.1,505.5 543.1,501 480.7,465" fill="#DDD5C4" /><polygon points="574.3,487.5 543.1,505.5 543.1,501 574.3,483" fill="#C9BFA8" /><polygon points="511.9,447 574.3,483 543.1,501 480.7,465" fill="#FFFDF8" /><polygon points="395.8,482.6 406.7,488.9 406.7,474.5 395.8,468.2" fill="#0F1F38" /><polygon points="413.7,484.8 406.7,488.9 406.7,474.5 413.7,470.4" fill="#0B1A30" /><polygon points="402.8,464.1 413.7,470.4 406.7,474.5 395.8,468.2" fill="#2E4468" /><polygon points="410.6,492 419.9,497.4 419.9,485.7 410.6,480.3" fill="#8C6B2E" /><polygon points="426.2,493.8 419.9,497.4 419.9,485.7 426.2,482.1" fill="#6E5222" /><polygon points="416.8,476.7 426.2,482.1 419.9,485.7 410.6,480.3" fill="#D4AF6A" /><polygon points="550.9,514.5 582.1,532.5 582.1,525.3 550.9,507.3" fill="#8C6B2E" /><polygon points="613.2,514.5 582.1,532.5 582.1,525.3 613.2,507.3" fill="#6E5222" /><polygon points="582.1,489.3 613.2,507.3 582.1,525.3 550.9,507.3" fill="#D4AF6A" /><polygon points="740.3,535.7 752,542.4 752,533.4 740.3,526.7" fill="#0F1F38" /><polygon points="763.7,535.7 752,542.4 752,533.4 763.7,526.7" fill="#0B1A30" /><polygon points="752,519.9 763.7,526.7 752,533.4 740.3,526.7" fill="#2E4468" /><polygon points="519.7,527.1 540,538.8 540,528 519.7,516.3" fill="#0F1F38" /><polygon points="543.1,537 540,538.8 540,528 543.1,526.2" fill="#0B1A30" /><polygon points="522.8,514.5 543.1,526.2 540,528 519.7,516.3" fill="#2E4468" /><polygon points="480.7,532.5 550.9,573 550.9,563.1 480.7,522.6" fill="#DDD5C4" /><polygon points="574.3,559.5 550.9,573 550.9,563.1 574.3,549.6" fill="#C9BFA8" /><polygon points="504.1,509.1 574.3,549.6 550.9,563.1 480.7,522.6" fill="#FFFDF8" /><polygon points="745.7,550.5 776.9,568.5 776.9,561.3 745.7,543.3" fill="#DDD5C4" /><polygon points="808.1,550.5 776.9,568.5 776.9,561.3 808.1,543.3" fill="#C9BFA8" /><polygon points="776.9,525.3 808.1,543.3 776.9,561.3 745.7,543.3" fill="#FFFDF8" /><polygon points="794.8,567.2 806.5,573.9 806.5,564.9 794.8,558.2" fill="#0F1F38" /><polygon points="818.2,567.2 806.5,573.9 806.5,564.9 818.2,558.2" fill="#0B1A30" /><polygon points="806.5,551.4 818.2,558.2 806.5,564.9 794.8,558.2" fill="#2E4468" /><polygon points="573.5,600.5 586,607.7 586,599.6 573.5,592.4" fill="#E6DFCF" /><polygon points="598.4,600.5 586,607.7 586,599.6 598.4,592.4" fill="#D9D0BC" /><polygon points="586,585.2 598.4,592.4 586,599.6 573.5,592.4" fill="#FFFDF8" /><polygon points="575,592.4 586,598.7 586,584.3 575,578" fill="#8C6B2E" /><polygon points="596.9,592.4 586,598.7 586,584.3 596.9,578" fill="#6E5222" /><polygon points="586,571.7 596.9,578 586,584.3 575,578" fill="#D4AF6A" /><polygon points="857.2,603.2 868.9,609.9 868.9,600.9 857.2,594.2" fill="#0F1F38" /><polygon points="880.6,603.2 868.9,609.9 868.9,600.9 880.6,594.2" fill="#0B1A30" /><polygon points="868.9,587.4 880.6,594.2 868.9,600.9 857.2,594.2" fill="#2E4468" /><polygon points="695.8,595.5 716.1,607.2 716.1,596.4 695.8,584.7" fill="#0F1F38" /><polygon points="719.2,605.4 716.1,607.2 716.1,596.4 719.2,594.6" fill="#0B1A30" /><polygon points="699,582.9 719.2,594.6 716.1,596.4 695.8,584.7" fill="#2E4468" /><polygon points="636.6,586.5 761.3,658.5 761.3,647.7 636.6,575.7" fill="#8C6B2E" /><polygon points="784.7,645 761.3,658.5 761.3,647.7 784.7,634.2" fill="#6E5222" /><polygon points="660,562.2 784.7,634.2 761.3,647.7 636.6,575.7" fill="#FFFDF8" /><polygon points="862.6,618 893.8,636 893.8,628.8 862.6,610.8" fill="#DDD5C4" /><polygon points="925,618 893.8,636 893.8,628.8 925,610.8" fill="#C9BFA8" /><polygon points="893.8,592.8 925,610.8 893.8,628.8 862.6,610.8" fill="#FFFDF8" /><polygon points="761.3,631.5 784.7,645 784.7,634.2 761.3,620.7" fill="#8C6B2E" /><polygon points="839.3,613.5 784.7,645 784.7,634.2 839.3,602.7" fill="#6E5222" /><polygon points="815.9,589.2 839.3,602.7 784.7,634.2 761.3,620.7" fill="#FFFDF8" /><polygon points="911.7,634.7 923.4,641.4 923.4,632.4 911.7,625.7" fill="#0F1F38" /><polygon points="935.1,634.7 923.4,641.4 923.4,632.4 935.1,625.7" fill="#0B1A30" /><polygon points="923.4,618.9 935.1,625.7 923.4,632.4 911.7,625.7" fill="#2E4468" /><polygon points="861.9,668 874.3,675.2 874.3,667.1 861.9,659.9" fill="#E6DFCF" /><polygon points="886.8,668 874.3,675.2 874.3,667.1 886.8,659.9" fill="#D9D0BC" /><polygon points="874.3,652.7 886.8,659.9 874.3,667.1 861.9,659.9" fill="#FFFDF8" /><polygon points="863.4,659.9 874.3,666.2 874.3,651.8 863.4,645.5" fill="#8C6B2E" /><polygon points="885.2,659.9 874.3,666.2 874.3,651.8 885.2,645.5" fill="#6E5222" /><polygon points="874.3,639.2 885.2,645.5 874.3,651.8 863.4,645.5" fill="#D4AF6A" /></svg><div id="pins"></div></div>
+ <div class="legend" id="legend"></div>
+</section>
+
+<!-- 3 · THE VISION (the window stays on screen) -->
+<section data-p="2" data-w="home" data-hl=".vc">
+ <div class="col n"><p class="kick" data-a>The vision</p><h2 data-a style="--i:1">Our website, December 2027.</h2><p data-a style="--i:2">Not a brochure. A live record of what we have done, open to everyone, with the numbers on the front page.</p></div>
+</section>
+<section data-p="2" data-w="record" data-hl=".split, .lgd">
+ <div class="col n"><p class="kick" data-a>Our record</p><h2 data-a style="--i:1">Every business, verified.</h2><p data-a style="--i:2">We say exactly what we did for each one: <b>founded, funded, supported or connected.</b> We never claim a business we only introduced.</p></div>
+</section>
+<section data-p="2" data-w="score" data-hl="th:last-child, td.l">
+ <div class="col n"><p class="kick" data-a>The scoreboard</p><h2 data-a style="--i:1">Seven numbers. Each needs an owner.</h2><p data-a style="--i:2">The scoreboard is public. The leads are left blank on purpose: the board agrees who owns each row.</p></div>
+</section>
+
+<!-- 4 · THE PLAN -->
+<section data-p="3" class="state">
+ <div class="col" style="width:1600px;gap:44px"><p class="kick" data-a>How we get there</p><h1 data-a style="--i:1">Now, where do we take our first step?</h1><p data-a style="--i:3;max-width:1000px">Four quarters. Four milestones. One public scoreboard that keeps us honest.</p></div>
+</section>
+
+<section data-p="3">
+ <div class="top"><p class="kick" data-a>The 2027 roadmap</p><h2 data-a style="--i:1">Four milestones to December</h2></div>
+ <div class="rail"><i></i></div>
+ <div class="qs">
+  <div data-a style="--i:3"><div class="dot"></div><small>Q1 · Jan – Mar</small><h3>Build the foundation</h3><p>Governance agreed, money controls in place, intake system live, first members in.</p><p class="ck"><b>100</b> members · <b>10</b> businesses</p></div>
+  <div data-a style="--i:5"><div class="dot"></div><small>Q2 · Apr – Jun</small><h3>Open the doors</h3><p>Public launch across diaspora cities, website live, ready for the summer arrivals.</p><p class="ck"><b>250</b> members · <b>30</b> businesses</p></div>
+  <div data-a style="--i:7"><div class="dot"></div><small>Q3 · Jul – Sep</small><h3>The first summer</h3><p>Peak season: welcome arrivals, match businesses on the ground, first field project live.</p><p class="ck"><b>400</b> members · <b>55</b> businesses</p></div>
+  <div data-a style="--i:9"><div class="dot"></div><small>Q4 · Oct – Dec</small><h3>Prove it</h3><p>Hit the targets, verify every number, publish our first annual report.</p><p class="ck"><b>500</b> members · <b>80</b> businesses</p></div>
+ </div>
+</section>
+
+<section data-p="3" data-q="0">
+ <div class="col" style="gap:24px"><p class="kick" data-a>Milestone 1 of 4 · Jan – Mar 2027</p><h2 data-a style="--i:1">Build the foundation</h2>
+ <div class="li" data-a style="--i:2">
+  <div><span>01</span><p><b>Board:</b> confirm roles, how decisions are made and a conflict-of-interest policy</p></div>
+  <div><span>02</span><p><span class="who">[<i></i>]</span> register the institution, open accounts with two signatures, keep funds separate</p></div>
+  <div><span>03</span><p><span class="who">[<i></i>]</span> build the Consultation intake form and member database</p></div>
+  <div><span>04</span><p><span class="who">[<i></i>]</span> bring the first 100 members through Consultation</p></div>
+  <div><span>05</span><p><span class="who">[<i></i>]</span> choose the first 10 businesses to work with</p></div>
+ </div></div>
+</section>
+<section data-p="3" data-q="1">
+ <div class="col" style="gap:24px"><p class="kick" data-a>Milestone 2 of 4 · Apr – Jun 2027</p><h2 data-a style="--i:1">Open the doors</h2>
+ <div class="li" data-a style="--i:2">
+  <div><span>01</span><p><span class="who">[<i></i>]</span> launch events in London, Toronto, Sweden and online</p></div>
+  <div><span>02</span><p><span class="who">[<i></i>]</span> website goes live with the public scoreboard</p></div>
+  <div><span>03</span><p><b>Welcoming:</b> arrival package ready for summer: orientation, housing and transport partners</p></div>
+  <div><span>04</span><p><span class="who">[<i></i>]</span> first public leadership programme cohort begins</p></div>
+  <div><span>05</span><p><span class="who">[<i></i>]</span> recruit our first 2 local researchers</p></div>
+ </div></div>
+</section>
+<section data-p="3" data-q="2">
+ <div class="col" style="gap:24px"><p class="kick" data-a>Milestone 3 of 4 · Jul – Sep 2027</p><h2 data-a style="--i:1">The first summer</h2>
+ <div class="li" data-a style="--i:2">
+  <div><span>01</span><p><b>Welcoming:</b> receive 100 diaspora arrivals in peak season</p></div>
+  <div><span>02</span><p><span class="who">[<i></i>]</span> business matchmaking sessions on the ground in Somalia</p></div>
+  <div><span>03</span><p><span class="who">[<i></i>]</span> first agriculture field project goes live</p></div>
+  <div><span>04</span><p><span class="who">[<i></i>]</span> first member-to-member business deal, properly documented</p></div>
+  <div><span>05</span><p><span class="who">[<i></i>]</span> mid-year public progress report</p></div>
+ </div></div>
+</section>
+<section data-p="3" data-q="3">
+ <div class="col" style="gap:24px"><p class="kick" data-a>Milestone 4 of 4 · Oct – Dec 2027</p><h2 data-a style="--i:1">Prove it</h2>
+ <div class="li" data-a style="--i:2">
+  <div><span>01</span><p><b>Every department:</b> hit the targets and back every number with evidence</p></div>
+  <div><span>02</span><p><span class="who">[<i></i>]</span> publish our first annual report, with full accounts</p></div>
+  <div><span>03</span><p><span class="who">[<i></i>]</span> 5 researchers paid and equipped, first project published</p></div>
+  <div><span>04</span><p><span class="who">[<i></i>]</span> set the 2028 plan, including a legal study for the capital network</p></div>
+  <div><span>05</span><p><b>Board:</b> review what worked and what didn’t, in public</p></div>
+ </div></div>
+</section>
+
+<section data-p="3" data-l>
+ <div class="top"><p class="kick" data-a>The climb</p><h2 data-a style="--i:1">Steady steps, with the summer as our big push</h2></div>
+ <div class="charts" id="charts"></div>
+</section>
+
+<section data-p="3" data-l>
+ <div class="top"><p class="kick" data-a>Money</p><h2 data-a style="--i:1">Four pots. They never mix.</h2><p data-a style="--i:2;max-width:1300px">Every pound has one home, with two signatures on every account. That separation is what makes us trustworthy.</p></div>
+ <div class="pots" data-a style="--i:3"><div class="p1"><h3>Operations</h3><span>Running the institution</span></div><div class="p2"><h3>Investment</h3><span>Member capital, kept apart</span></div><div class="p3"><h3>Research</h3><span>Paying and equipping researchers</span></div><div class="p4"><h3>Grants</h3><span>Any donated or charitable money</span></div></div>
+ <p class="potcap" data-a style="--i:5">From Q1: accounts opened with two signatures and funds kept separate. In Q4 every pot is reported in our first annual report.</p>
+</section>
+
+<!-- 5 · THE LONG TERM AND YOUR STEP -->
+<section data-p="4">
+ <div class="top"><p class="kick" data-a>The long term</p><h2 data-a style="--i:1">2027 is the first step. This is where the road goes.</h2></div>
+ <div class="hz">
+  <div data-a style="--i:3"><p class="yr">2028–29</p><h3>Scale</h3><ul><li>A second city hub in Somalia</li><li>Membership services cover our running costs</li><li>A legally structured pilot of the Somali Capital Network</li></ul></div>
+  <div data-a style="--i:5"><p class="yr">2030</p><h3>Infrastructure</h3><ul><li>A dedicated research centre with paid local scientists</li><li>Hundreds of businesses on our record</li><li>Members serving across Somalia’s institutions</li></ul></div>
+  <div data-a style="--i:7"><p class="yr">2035</p><h3>Lasting</h3><ul><li>A working capital network where Somalis finance Somali businesses</li><li>World-class Somali researchers, trained at home</li><li>A part of Somalia’s growing capital markets</li></ul></div>
+ </div>
+ <p class="fine" data-a style="--i:9">Directions, not promises. Each one depends on delivering 2027. The capital network only goes ahead with the right legal structures and permissions.</p>
+</section>
+
+<section data-p="4">
+ <div class="top" style="top:150px;gap:30px"><p class="kick" data-a>Your first step</p><h1 data-a style="--i:1;font-size:160px">The 500 starts with you.</h1></div>
+ <div class="tc">
+  <div data-a style="--i:3"><small>01</small><h3>Book a consultation</h3><p>Tell us who you are, what you do and what you want to build. We point you to the right department.</p></div>
+  <div data-a style="--i:4"><small>02</small><h3>Bring what you have</h3><p>Skills, a business, a network, time. Every member strengthens every other member.</p></div>
+  <div data-a style="--i:5"><small>03</small><h3>Hold us to it</h3><p>Follow the public scoreboard. If we miss a number, you’ll see it, and so will we.</p></div>
+ </div>
+</section>
+
+<section data-p="4" data-nb>
+ <div class="ctr" style="gap:40px">
+  <div class="halo"></div>
+  <div class="lock" data-a style="position:relative;gap:40px"><svg class="mk" viewBox="-4 -4 128 128" width="200" height="200" aria-label="Somali Diaspora Institution mark"><use href="#sdi" x="-4" y="-4" width="128" height="128"/></svg><span class="rule"></span><div><p class="wm" style="font-size:54px">Somali<br>Diaspora<br>Institution</p><p class="tl" style="font-size:19px;margin-top:16px">Connect · Invest · Empower</p></div></div>
+  <p class="quote" data-a style="--i:2;font-size:76px;position:relative">We work for one another as we work for ourselves.</p>
+  <p class="qr" data-a style="--i:4;position:relative">[ Sign-up link / QR code ]</p>
+ </div>
+</section>
+
+<!-- props that stay on screen across slides -->
+<div id="win"><div id="bar"><i></i><i></i><i></i><span id="url">www.ourname.so</span></div>
+ <div id="vw">
+  <div class="v" data-v="home">
+   <div class="sn"><span class="b"><svg aria-hidden="true"><use href="#sdi"/></svg>SOMALI DIASPORA INSTITUTION</span><nav2><span>Join</span><span>Departments</span><span>Our record</span><span>Arrive</span></nav2></div>
+   <div class="vh"><h4>Land with us. Build with us.</h4><p>The landing zone for the Somali diaspora. One front door to business, leadership, research and home.</p><span class="vbtn">Start your consultation →</span></div>
+   <div class="vc"><div><b>500+</b><span>members through Consultation</span></div><div><b>80+</b><span>businesses on our record</span></div><div><b>20+</b><span>members in public leadership</span></div><div><b>200+</b><span>diaspora arrivals welcomed</span></div><div><b>150+</b><span>local jobs created</span></div><div><b>5</b><span>local researchers trained and paid</span></div></div>
+   <div class="vp"><h5>What brings you here?</h5><div class="paths"><div><strong>Build</strong><span>Start or grow a business</span></div><div><strong>Lead</strong><span>Public leadership pathway</span></div><div><strong>Arrive</strong><span>Travel, housing, introductions</span></div><div><strong>Research</strong><span>Train and get paid</span></div><div><strong>Invest</strong><span>Back Somali businesses</span></div></div></div>
+  </div>
+  <div class="v" data-v="record">
+   <div class="sn"><span class="b"><svg aria-hidden="true"><use href="#sdi"/></svg>SOMALI DIASPORA INSTITUTION</span><nav2><span>Join</span><span>Departments</span><u>Our record</u><span>Arrive</span></nav2></div>
+   <div class="vr"><h4>80 businesses. Every one verified.</h4><p>Exactly what we did for each one.</p>
+    <div class="split"><i style="flex:10;background:#0B1A30"></i><i style="flex:5;background:#8C6B2E"></i><i style="flex:30;background:#D4AF6A"></i><i style="flex:35;background:#E6DFCF"></i></div>
+    <div class="lgd"><span><i style="background:#0B1A30"></i>10 founded through us</span><span><i style="background:#8C6B2E"></i>5 funded by members</span><span><i style="background:#D4AF6A"></i>30 supported to grow</span><span><i style="background:#E6DFCF"></i>35 connected to partners</span></div>
+    <div class="bz"><div><small>Founded</small><strong>[Sesame farming co-op]</strong><span>Agriculture</span><em>View evidence →</em></div><div><small>Supported</small><strong>[Solar kiosk network]</strong><span>Energy</span><em>View evidence →</em></div><div><small>Connected</small><strong>[Fish cold-chain]</strong><span>Fisheries</span><em>View evidence →</em></div><div><small>Founded</small><strong>[Software studio]</strong><span>Technology</span><em>View evidence →</em></div><div><small>Funded</small><strong>[Guesthouse]</strong><span>Hospitality</span><em>View evidence →</em></div><div><small>Supported</small><strong>[Medical supplies]</strong><span>Health</span><em>View evidence →</em></div></div>
+   </div>
+  </div>
+  <div class="v" data-v="score">
+   <div class="sn"><span class="b"><svg aria-hidden="true"><use href="#sdi"/></svg>SOMALI DIASPORA INSTITUTION</span><nav2><span>Join</span><span>Departments</span><u>Scoreboard</u><span>Arrive</span></nav2></div>
+   <div class="vr" style="padding-top:28px"><h4 style="font-size:44px">The 2027 scoreboard</h4>
+    <table><tr><th>Target</th><th>By Dec 2027</th><th>Department</th><th>Lead</th></tr>
+    <tr><td>Members through Consultation</td><td class="t">500+</td><td>Consultation &amp; Member Services</td><td class="l">[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</td></tr>
+    <tr><td>Businesses on our record</td><td class="t">80+</td><td>Business &amp; Development</td><td class="l">[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</td></tr>
+    <tr><td>Members in public leadership</td><td class="t">20+</td><td>Politics &amp; Public Affairs</td><td class="l">[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</td></tr>
+    <tr><td>Diaspora arrivals welcomed</td><td class="t">200+</td><td>Welcoming, Travel &amp; Integration</td><td class="l">[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</td></tr>
+    <tr><td>Local jobs created</td><td class="t">150+</td><td>Business &amp; Development</td><td class="l">[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</td></tr>
+    <tr><td>Local researchers trained and paid</td><td class="t">5</td><td>Research &amp; Knowledge</td><td class="l">[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</td></tr>
+    <tr><td>Public annual report with accounts</td><td class="t">1</td><td>Finance</td><td class="l">[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</td></tr></table>
+   </div>
+  </div>
+  <div id="hl"></div>
+ </div>
+</div>
+
+<div id="trk" aria-live="polite"><div class="hd"><small id="trkw">Checkpoint</small><span>Running totals</span></div><div id="trows"></div></div>
+
+<nav aria-label="Sections"></nav>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const names=['The goal','Who we are','The vision','The plan','Your first step'];
+const blank='[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]';
+
+/* content */
+const team=[['Najma','Birmingham','Passionate about politics and public leadership.'],['Ahmed','Canada','A true people person and natural connector who brings people together.'],['Munira','Canada','Data collection specialist and entrepreneur who runs her own restaurant.'],['Mo Ms','UAE','Ambitious young graphic designer and content creator. Works closely with Munira.'],['Khaalid','London','Business and agriculture enthusiast, into research for development. Former UK project manager.'],['Mo Brum','Birmingham','Scientist and researcher.'],['Abdirashid','London','Software engineer who held a UK contract with the NHS for his expertise.'],['Mo','Canada','Businessman with a hotel and restaurant in Somalia. A finance expert and active member.'],['Yonis','Sweden','Works for an NGO, runs surveys and partners with NGOs internationally.'],['Abdulmalik','Manchester','Strategist.']];
+$('#team').innerHTML=team.map((t,i)=>`<div class="pc" data-a style="--i:${2+i*.6}"><div class="row"><div class="av">${t[0].split(' ').map(w=>w[0]).join('')}</div><span class="where">${t[1]}</span></div><h3>${t[0]}</h3><p>${t[2]}</p></div>`).join('');
+const depts=[['02','Business &amp; Development','Start, grow and expand businesses in Somalia: local partners, agriculture, market entry and responsible investment.','80+ businesses'],['03','Politics &amp; Public Affairs','A nonpartisan pathway into public leadership, policy and service in Somalia’s institutions.','20+ public leaders'],['04','Welcoming, Travel &amp; Integration','Arrival, housing, transport, introductions and culture for returnees, visitors and artists.','200+ arrivals'],['05','Research &amp; Knowledge','Find, train, pay and equip talented Somalis to become world-class researchers.','5 researchers']];
+$('#depts').innerHTML=depts.map((d,i)=>`<div class="dept" data-a style="--i:${4+i}"><p class="dn">${d[0]}</p><h3>${d[1]}</h3><p>${d[2]}</p><div class="goal"><small>2027 target</small><strong>${d[3]}</strong><em>Lead: ${blank}</em></div></div>`).join('');
+const pins=[[766.5,542.5],[493.7,430],[244.3,259],[879.5,382.8],[501.5,146.5]];
+$('#pins').innerHTML=pins.map((p,i)=>`<div class="pin" style="left:${p[0]}px;top:${p[1]}px">${i+1}</div>`).join('');
+const leg=[['Consultation &amp; Member Services','Reception and consultation tables, by the entrance'],['Welcoming, Travel &amp; Integration','Arrivals lounge and travel desk'],['Business &amp; Development','Open desks for founders and partners'],['Politics &amp; Public Affairs','Glass boardroom for briefings'],['Research &amp; Knowledge','Lab benches, screens and servers']];
+$('#legend').innerHTML=leg.map((l,i)=>`<div data-a style="--i:${3+i}"><span class="pin">${i+1}</span><div><h3>${l[0]}</h3><p>${l[1]}</p></div></div>`).join('')+'<p class="note" data-a style="--i:9">Illustrative concept. Location and size to be decided.</p>';
+const climb=[['Members','500+',[100,250,400,500]],['Businesses','80+',[10,30,55,80]],['Public leaders','20+',[3,8,14,20]],['Diaspora arrivals','200+',[20,60,160,200]]];
+$('#charts').innerHTML=climb.map((c,ci)=>{const m=Math.max(...c[2]);return `<div class="ch" data-a style="--i:${2+ci}"><h3>${c[0]}</h3><small>Target ${c[1]}</small><div class="bars">${c[2].map((v,k)=>`<div><b style="animation-delay:${1+ci*.15+k*.18}s">${v}</b><i style="height:${Math.max(4,v/m*86)}%;animation-delay:${.6+ci*.15+k*.18}s"></i></div>`).join('')}</div><div class="qx"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span></div></div>`}).join('');
+/* quarter tracker */
+const rows=[['Members',500],['Businesses',80],['Public leaders',20],['Diaspora arrivals',200],['Researchers',5]];
+const Q=[['Checkpoint · 31 March',[100,10,3,20,0]],['Checkpoint · 30 June',[250,30,8,60,2]],['Checkpoint · 30 September',[400,55,14,160,3]],['Target · 31 December',[500,80,20,200,5]]];
+$('#trows').innerHTML=rows.map(r=>`<div class="tr"><div class="t1"><span>${r[0]}</span><b>0</b></div><div class="bar"><i></i></div><small>2027 target ${r[1]}${r[1]>5?'+':''}</small></div>`).join('');
+const shown=rows.map(()=>0);
+
+function tween(el,from,to,suf,delay,dur){if(reduce){el.textContent=to+suf;return}const t0=performance.now()+delay;const step=now=>{const k=Math.min(1,Math.max(0,(now-t0)/dur));const e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*e)+(k===1?suf:'');if(k<1)requestAnimationFrame(step)};el.textContent=from;requestAnimationFrame(step)}
+function setTracker(q){$('#trkw').textContent=Q[q][0];$$('#trows .tr').forEach((r,i)=>{const v=Q[q][1][i];tween(r.querySelector('b'),shown[i],v,q===3&&i<4?'+':'',350,1200);r.querySelector('i').style.width=Math.min(100,v/rows[i][1]*100)+'%';shown[i]=v})}
+function resetTracker(){shown.fill(0);$$('#trows .tr').forEach(r=>{r.querySelector('b').textContent='0';r.querySelector('i').style.width='0'})}
+
+/* sky: flights into Somalia */
+const cv=$('#sky'),cx=cv.getContext('2d'),K=1.5;cv.width=1920*K;cv.height=1080*K;cx.scale(K,K);
+const proj=(lon,lat)=>[720+(lon+85)/160*1140,110+(66-lat)/78*800];
+const home=proj(45.3,2.0);
+const cities=[['London',-0.1,51.5],['Birmingham',-1.9,52.5],['Manchester',-2.2,53.5],['Canada',-79.4,43.7],['Sweden',18.1,59.3],['UAE',55.3,25.2]];
+const arcs=cities.map((c,i)=>{const a=proj(c[1],c[2]);return{a,c:[(a[0]+home[0])/2,Math.min(a[1],home[1])-Math.hypot(home[0]-a[0],home[1]-a[1])*.3],t:Math.random(),sp:.0028+i*.0003}});
+const grid=[];for(let y=20;y<1080;y+=36)for(let x=20;x<1920;x+=36)grid.push([x,y,Math.random()*6.28]);
+const qp=(p,t)=>{const u=1-t;return[u*u*p.a[0]+2*u*t*p.c[0]+t*t*home[0],u*u*p.a[1]+2*u*t*p.c[1]+t*t*home[1]]};
+let ripples=[],last=0,skyOn=false;
+function sky(now){if(!skyOn)return;const dt=Math.min(50,now-last||16);last=now;cx.clearRect(0,0,1920,1080);
+ for(const d of grid){cx.fillStyle=`rgba(184,194,211,${.06+.05*Math.sin(now*.001+d[2])})`;cx.fillRect(d[0],d[1],2,2)}
+ for(const p of arcs){cx.beginPath();cx.moveTo(...p.a);cx.quadraticCurveTo(...p.c,...home);cx.strokeStyle='rgba(212,175,106,.2)';cx.lineWidth=1.6;cx.stroke();
+  if(!reduce){p.t+=p.sp*dt/16;if(p.t>=1){p.t=0;ripples.push({r:0,a:1})}}
+  for(let k=0;k<22;k++){const tt=p.t-k*.011;if(tt<0)break;const q=qp(p,tt);cx.fillStyle=`rgba(212,175,106,${(1-k/22)*.95})`;cx.beginPath();cx.arc(q[0],q[1],4*(1-k/22)+.8,0,6.29);cx.fill()}
+  const h=qp(p,p.t),g=cx.createRadialGradient(h[0],h[1],0,h[0],h[1],26);g.addColorStop(0,'rgba(243,223,166,.6)');g.addColorStop(1,'rgba(212,175,106,0)');cx.fillStyle=g;cx.beginPath();cx.arc(h[0],h[1],26,0,6.29);cx.fill();
+  cx.fillStyle='#F7F3EA';cx.beginPath();cx.arc(p.a[0],p.a[1],5,0,6.29);cx.fill()}
+ ripples=ripples.filter(r=>r.a>0);for(const r of ripples){r.r+=1.3*dt/16;r.a-=.011*dt/16;cx.strokeStyle=`rgba(212,175,106,${Math.max(0,r.a)})`;cx.lineWidth=2.5;cx.beginPath();cx.arc(home[0],home[1],r.r,0,6.29);cx.stroke()}
+ const pu=1+.25*Math.sin(now*.004),hg=cx.createRadialGradient(home[0],home[1],0,home[0],home[1],70*pu);hg.addColorStop(0,'rgba(212,175,106,.7)');hg.addColorStop(1,'rgba(212,175,106,0)');cx.fillStyle=hg;cx.beginPath();cx.arc(home[0],home[1],70*pu,0,6.29);cx.fill();
+ cx.fillStyle='#4189DD';cx.beginPath();cx.arc(home[0],home[1],11,0,6.29);cx.fill();
+ cx.font='600 22px Inter, Arial, sans-serif';cx.fillStyle='rgba(247,243,234,.9)';
+ const uk=arcs[2].a;cx.fillText('London · Birmingham · Manchester',arcs[0].a[0]+18,uk[1]-14);
+ cx.fillText('Canada',arcs[3].a[0]-30,arcs[3].a[1]-20);cx.fillText('Sweden',arcs[4].a[0]+14,arcs[4].a[1]-8);cx.fillText('UAE',arcs[5].a[0]+16,arcs[5].a[1]+8);
+ cx.font='700 36px Cormorant Garamond, Georgia, serif';cx.fillStyle='#D4AF6A';cx.fillText('Somalia',home[0]+24,home[1]+11);
+ requestAnimationFrame(sky)}
+
+/* presenter */
+const S=$$('section');
+const first=p=>S.findIndex(s=>+s.dataset.p===p);
+const firstOf=a=>S.findIndex(s=>a in s.dataset);
+names.forEach((n,p)=>{const b=document.createElement('button');b.textContent=n;b.onclick=e=>{e.stopPropagation();b.blur();go(first(p))};$('nav').append(b)});
+let at=-1;
+function go(n){n=Math.max(0,Math.min(S.length-1,n));if(n===at)return;const s=S[n],d=s.dataset,prev=at;at=n;
+ S.forEach((x,i)=>x.classList.toggle('on',i===n));document.body.classList.toggle('light','l' in d);
+ $('#brand').classList.toggle('off','nb' in d||'w' in d);$('#count').classList.toggle('off','nb' in d||'w' in d);$('#count').textContent=String(n+1).padStart(2,'0')+' / '+S.length;
+ // counters on this slide
+ s.querySelectorAll('[data-n]').forEach(el=>tween(el,0,+el.dataset.n,'',+(el.dataset.d||300),1400));
+ // the website window
+ const fw=firstOf('w');$('#win').style.transform=`translate(${d.w?630:n<fw?2100:-1500}px,0)`;
+ if(d.w)$$('#vw>.v').forEach(v=>v.classList.toggle('cur',v.dataset.v===d.w));
+ $('#url').textContent=d.w==='record'?'www.ourname.so/our-record':d.w==='score'?'www.ourname.so/scoreboard':'www.ourname.so';
+ const h=$('#hl');h.classList.toggle('on',!!d.hl);if(d.hl){const v=$(`#vw>.v[data-v="${d.w}"]`),vr=$('#vw').getBoundingClientRect(),k=vr.width/1210;let L=1e9,T=1e9,R=-1e9,B=-1e9;v.querySelectorAll(d.hl).forEach(el=>{const r=el.getBoundingClientRect();L=Math.min(L,r.left);T=Math.min(T,r.top);R=Math.max(R,r.right);B=Math.max(B,r.bottom)});const p=12,x0=Math.max(10,(L-vr.left)/k-p),x1=Math.min(1200,(R-vr.left)/k+p),y0=Math.max(10,(T-vr.top)/k-p),y1=Math.min(764,(B-vr.top)/k+p);Object.assign(h.style,{left:x0+'px',top:y0+'px',width:x1-x0+'px',height:y1-y0+'px'})}
+ $('#demo').classList.toggle('on',!!d.w);
+ // the quarter tracker
+ const fq=firstOf('q');$('#trk').style.transform=`translate(${'q' in d?0:n<fq?1000:-1800}px,0)`;
+ if('q' in d){if(prev<fq||!S[prev]||!('q' in S[prev].dataset))resetTracker();setTracker(+d.q)}
+ // sky
+ const wantSky=!!s.querySelector('#sky');if(wantSky&&!skyOn){skyOn=true;last=0;requestAnimationFrame(sky)}else if(!wantSky)skyOn=false;
+ [...$('nav').children].forEach((b,p)=>{const f=first(p),c=S.filter(x=>+x.dataset.p===p).length;b.style.setProperty('--p',100*Math.max(0,Math.min(1,(n-f+1)/c))+'%');b.classList.toggle('on',p===+d.p)});
+ history.replaceState(null,'','#'+(n+1))}
+let turned=false;
+function fit(){let w=document.body.clientWidth,h=document.body.clientHeight;turned=h>w&&matchMedia('(pointer:coarse)').matches;if(turned)[w,h]=[h,w];
+ $('#stage').style.transform=`${turned?'rotate(90deg) ':''}scale(${Math.min(w/1920,h/1080)}) translate(-50%,-50%)`}
+addEventListener('resize',fit);fit();
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key;
+ if(['ArrowRight','ArrowDown','PageDown',' '].includes(k)||(k==='Enter'&&!e.target.closest('button'))){if(k===' '&&e.target.closest('button'))return;e.preventDefault();go(at+1)}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(k)){e.preventDefault();go(at-1)}
+ else if(k==='Home')go(0);else if(k==='End')go(S.length-1);
+ else if(k==='f'||k==='F')document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()});
+let sx=null,sy,swiped=false;
+addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY;swiped=false});
+addEventListener('pointerup',e=>{if(sx!==null){const x=e.clientX-sx,y=e.clientY-sy,m=Math.abs(x)>Math.abs(y)?x:y;if(Math.abs(m)>50){swiped=true;go(at+(m<0?1:-1))}}sx=null});
+addEventListener('click',e=>{if(swiped||e.target.closest('button'))return;go(at+((turned?e.clientY/innerHeight:e.clientX/innerWidth)<.25?-1:1))});
+addEventListener('hashchange',()=>go((+location.hash.slice(1)||1)-1));
+document.body.style.touchAction='none';
+go((+location.hash.slice(1)||1)-1);
+</script>
+</body>
+</html>
